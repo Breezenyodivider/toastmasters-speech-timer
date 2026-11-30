@@ -19,15 +19,15 @@
 
 <br/>
 
-<a href="https://share.google/IQjNBEcAJ6guNsGWd">
+<a href="https://share.google/0uOuEfACiWYqfPd00">
   <img src="https://img.shields.io/badge/🚀_OPEN_TIMER-800F2F?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=590A21" alt="Open Timer" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/IQjNBEcAJ6guNsGWd">
+<a href="https://share.google/0uOuEfACiWYqfPd00">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD_APP-A4133C?style=for-the-badge&logo=pwa&logoColor=white&labelColor=6E0D28" alt="Download App" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/IQjNBEcAJ6guNsGWd">
+<a href="https://share.google/0uOuEfACiWYqfPd00">
   <img src="https://img.shields.io/badge/📚_GUIDE-FF4D6D?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=CC3E57" alt="Guide" height="45"/>
 </a>
 
@@ -152,13 +152,13 @@ Using this timer in your club? Have a feature idea? Let us know!
 
 <div align="center">
 
-<a href="https://share.google/IQjNBEcAJ6guNsGWd">
+<a href="https://share.google/0uOuEfACiWYqfPd00">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/IQjNBEcAJ6guNsGWd">
+<a href="https://share.google/0uOuEfACiWYqfPd00">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-FF4D6D?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/IQjNBEcAJ6guNsGWd">
+<a href="https://share.google/0uOuEfACiWYqfPd00">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-800F2F?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
 
